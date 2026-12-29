@@ -8,16 +8,20 @@ Building scalable Python/FastAPI backends, local-first React apps, and practical
 ### 🛠 Tech Stack
 - **Languages & Core:** Python, SQL, JavaScript, HTML/CSS
 - **Backend & Databases:** FastAPI, REST APIs, SQLAlchemy, PostgreSQL, MongoDB, Redis
-- **AI / ML & Data:** Pandas, NumPy, XGBoost, OpenCV, Matplotlib, Streamlit
+- **AI / ML & Data:** Pandas, NumPy, XGBoost, scikit-learn, OpenCV, Matplotlib, Streamlit
 - **Frontend & Tools:** React, Vite, Tailwind CSS, Docker, Git, GitHub Actions, Azure (AZ-900 / AI-900), OCI
 
 ---
 
 ### 🚀 Featured Projects
-- **[Intelligent Cognitive Alarm Platform](https://github.com/Nehagoswami21)** — Built during my Infosys Springboard internship using Python, FastAPI, React, PostgreSQL, MongoDB, Redis, XGBoost, and Docker.
-- **[CogniSuite](https://github.com/Nehagoswami21)** — Modular AI productivity platform (FastAPI, React, Gemini API) supporting document processing, workflow automation, and voice interfaces.
-- **[Cardiovascular Disease Data Analysis](https://github.com/Nehagoswami21)** — End-to-end exploratory analysis on a 70,000-record dataset using Pandas, NumPy, Matplotlib, and Seaborn.
-- **[Alex (In Progress)](https://github.com/Nehagoswami21)** — Offline-first multi-language AI speaking and mock-interview studio built with React, Vite, FastAPI, and Web Speech APIs.
+- **[Intelligent Cognitive Alarm Platform](https://github.com/Nehagoswami21/CognitiveAlarm)** — Full-stack ML-powered alarm & habit platform (FastAPI, React, PostgreSQL, XGBoost, OAuth2, Docker, `pytest` / `vitest`).
+- **[CogniSuite — Spatial AI Studio](https://github.com/Nehagoswami21/CogniSuite)** · [Live Demo](https://cogni-suite.vercel.app) — Modular AI productivity workspace (FastAPI, React, Gemini API, ChromaDB) with Synthetic Data Generator, Document Inspector, Code Analyzer, and Voice Assistant.
+- **[Megan AI Assistant](https://github.com/Nehagoswami21/Megan-assistant)** · [Live Demo](https://megan-assistant.onrender.com) — FastAPI SSE-streaming AI & voice assistant combining a custom `scikit-learn` intent classifier with Gemini/Ollama fallback and interactive web widgets.
+- **[Customer Support Chatbot Portal](https://github.com/Nehagoswami21/customer-support-chatbot-portal)** · [Live Demo](https://customer-support-chatbot-portal.vercel.app) — Role-based support platform with Gemini/FAQ AI chat, ticket triage threads, and an admin command center with AI-drafted replies.
+- **[ResuLLMe — AI Resume Studio](https://github.com/Nehagoswami21/ai-resume-builder)** · [Live Demo](https://ai-resume-builder-blue-alpha.vercel.app) — Privacy-first ATS resume tailoring app with live keyword-gap scoring, LaTeX (`.tex`) export, and A4 print-to-PDF formatting.
+- **[JLPT Master (N5–N1)](https://github.com/Nehagoswami21/jlpt-app)** · [Live Demo](https://jlpt-app-dusky.vercel.app) — Interactive Japanese vocabulary studio with 3D flip flashcards, Web Speech pronunciation, adaptive timed quizzes, and local mastery tracking.
+
+More projects & portfolio: **[nehagoswami21.github.io](https://nehagoswami21.github.io)** · **[Pact (Offline Android APK)](https://nehagoswami21.github.io/Pact/)** · **[Cloud Resource Monitor](https://cloud-resource-monitoring-dashboard-xjl7.onrender.com/)**
 
 ---
 
@@ -30,3 +34,4 @@ Building scalable Python/FastAPI backends, local-first React apps, and practical
 ### 📫 Connect With Me
 - LinkedIn: [linkedin.com/in/ngg07](https://www.linkedin.com/in/ngg07)
 - Email: [nehagoswamigoswami627@gmail.com](mailto:nehagoswamigoswami627@gmail.com)
+- Portfolio: [nehagoswami21.github.io](https://nehagoswami21.github.io)
