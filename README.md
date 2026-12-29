@@ -28,5 +28,5 @@ Building scalable Python/FastAPI backends, local-first React apps, and practical
 ---
 
 ### 📫 Connect With Me
-- LinkedIn: [Add LinkedIn URL]
+- LinkedIn: [linkedin.com/in/ngg07](https://www.linkedin.com/in/ngg07)
 - Email: [Add Email]
